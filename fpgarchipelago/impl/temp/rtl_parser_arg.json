@@ -1,0 +1,84 @@
+{
+    "Device": "GW2AR-18C",
+    "Files": [
+        {
+            "Path": "/home/m4gn3t/Projects/FPGArchipelago/fpgarchipelago/src/arm7tdmi.v",
+            "Type": "verilog"
+        },
+        {
+            "Path": "/home/m4gn3t/Projects/FPGArchipelago/fpgarchipelago/src/cart_verify.v",
+            "Type": "verilog"
+        },
+        {
+            "Path": "/home/m4gn3t/Projects/FPGArchipelago/fpgarchipelago/src/cpu_control.v",
+            "Type": "verilog"
+        },
+        {
+            "Path": "/home/m4gn3t/Projects/FPGArchipelago/fpgarchipelago/src/dac.v",
+            "Type": "verilog"
+        },
+        {
+            "Path": "/home/m4gn3t/Projects/FPGArchipelago/fpgarchipelago/src/dma.v",
+            "Type": "verilog"
+        },
+        {
+            "Path": "/home/m4gn3t/Projects/FPGArchipelago/fpgarchipelago/src/ewram.v",
+            "Type": "verilog"
+        },
+        {
+            "Path": "/home/m4gn3t/Projects/FPGArchipelago/fpgarchipelago/src/gba.v",
+            "Type": "verilog"
+        },
+        {
+            "Path": "/home/m4gn3t/Projects/FPGArchipelago/fpgarchipelago/src/iwram.v",
+            "Type": "verilog"
+        },
+        {
+            "Path": "/home/m4gn3t/Projects/FPGArchipelago/fpgarchipelago/src/key_control.v",
+            "Type": "verilog"
+        },
+        {
+            "Path": "/home/m4gn3t/Projects/FPGArchipelago/fpgarchipelago/src/oam.v",
+            "Type": "verilog"
+        },
+        {
+            "Path": "/home/m4gn3t/Projects/FPGArchipelago/fpgarchipelago/src/pal_ram.v",
+            "Type": "verilog"
+        },
+        {
+            "Path": "/home/m4gn3t/Projects/FPGArchipelago/fpgarchipelago/src/ppu.v",
+            "Type": "verilog"
+        },
+        {
+            "Path": "/home/m4gn3t/Projects/FPGArchipelago/fpgarchipelago/src/prefetch.v",
+            "Type": "verilog"
+        },
+        {
+            "Path": "/home/m4gn3t/Projects/FPGArchipelago/fpgarchipelago/src/prefetch_buff.v",
+            "Type": "verilog"
+        },
+        {
+            "Path": "/home/m4gn3t/Projects/FPGArchipelago/fpgarchipelago/src/sm83.v",
+            "Type": "verilog"
+        },
+        {
+            "Path": "/home/m4gn3t/Projects/FPGArchipelago/fpgarchipelago/src/sound_gen.v",
+            "Type": "verilog"
+        },
+        {
+            "Path": "/home/m4gn3t/Projects/FPGArchipelago/fpgarchipelago/src/vram.v",
+            "Type": "verilog"
+        },
+        {
+            "Path": "/home/m4gn3t/Projects/FPGArchipelago/fpgarchipelago/src/sm83_tb.v",
+            "Type": "verilog"
+        }
+    ],
+    "IncludePath": [
+    ],
+    "LoopLimit": 2000,
+    "ResultFile": "/home/m4gn3t/Projects/FPGArchipelago/fpgarchipelago/impl/temp/rtl_parser.result",
+    "Top": "",
+    "VerilogStd": "verilog_2001",
+    "VhdlStd": "vhdl_93"
+}

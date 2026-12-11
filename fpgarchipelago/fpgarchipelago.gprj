@@ -1,0 +1,27 @@
+<?xml version="1" encoding="UTF-8"?>
+<!DOCTYPE gowin-fpga-project>
+<Project>
+    <Template>FPGA</Template>
+    <Version>5</Version>
+    <Device name="GW2AR-18C" pn="GW2AR-LV18QN88C8/I7">gw2ar18c-000</Device>
+    <FileList>
+        <File path="src/arm7tdmi.v" type="file.verilog" enable="1"/>
+        <File path="src/cart_verify.v" type="file.verilog" enable="1"/>
+        <File path="src/cpu_control.v" type="file.verilog" enable="1"/>
+        <File path="src/dac.v" type="file.verilog" enable="1"/>
+        <File path="src/dma.v" type="file.verilog" enable="1"/>
+        <File path="src/ewram.v" type="file.verilog" enable="1"/>
+        <File path="src/gba.v" type="file.verilog" enable="1"/>
+        <File path="src/iwram.v" type="file.verilog" enable="1"/>
+        <File path="src/key_control.v" type="file.verilog" enable="1"/>
+        <File path="src/oam.v" type="file.verilog" enable="1"/>
+        <File path="src/pal_ram.v" type="file.verilog" enable="1"/>
+        <File path="src/ppu.v" type="file.verilog" enable="1"/>
+        <File path="src/prefetch.v" type="file.verilog" enable="1"/>
+        <File path="src/prefetch_buff.v" type="file.verilog" enable="1"/>
+        <File path="src/sm83.v" type="file.verilog" enable="1"/>
+        <File path="src/sm83_tb.v" type="file.verilog" enable="1"/>
+        <File path="src/sound_gen.v" type="file.verilog" enable="1"/>
+        <File path="src/vram.v" type="file.verilog" enable="1"/>
+    </FileList>
+</Project>

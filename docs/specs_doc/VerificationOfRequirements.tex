@@ -34,10 +34,15 @@
 The accuracy and ease-of-use for the console shall be tested via play-testing.
 
 \subsection{Hardware}
+The hardware shall be verified before being integrated into the system. Each component shall be tested for working status before being connected into the over-all system. A multimeter and connectivity probe shall verify this.
 
+The FPGA shall be verified working by use of the Sipeed examples.
 
 \subsection{Firmware}
+The firmware shall be verified against a stock GBA. Any discrepencies shall be debugged over JTAG and UART.
 
+Each system compoment shall have its own testbench to verify signal routing and communication.
 
 \subsection{Software}
+Software shall be verified in a test AP environment.
 

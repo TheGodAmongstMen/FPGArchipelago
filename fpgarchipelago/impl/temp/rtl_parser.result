@@ -1,0 +1,20 @@
+[
+    {
+        "InstFile": "/home/m4gn3t/Documents/fpgarchipelago/src/wram/wram.v",
+        "InstLine": 2842,
+        "InstName": "wram",
+        "ModuleFile": "/home/m4gn3t/Documents/fpgarchipelago/src/wram/wram.v",
+        "ModuleLine": 2842,
+        "ModuleName": "wram",
+        "SubInsts": [
+            {
+                "InstFile": "/home/m4gn3t/Documents/fpgarchipelago/src/wram/wram.v",
+                "InstLine": 3094,
+                "InstName": "sdrc_top_inst",
+                "ModuleFile": "/home/m4gn3t/Documents/fpgarchipelago/src/wram/wram.v",
+                "ModuleLine": 20,
+                "ModuleName": "~top.wram"
+            }
+        ]
+    }
+]
