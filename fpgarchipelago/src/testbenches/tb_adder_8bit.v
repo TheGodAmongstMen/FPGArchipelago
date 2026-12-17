@@ -25,7 +25,7 @@ module tb_adder_8bit;
 
   initial begin
     $dumpfile("8bit_adder.vcd");
-    $dumpvars(0, tb_8bit_adder);
+    $dumpvars(0, tb_adder_8bit);
 
     a = 8'd0;
     b = 8'd0;

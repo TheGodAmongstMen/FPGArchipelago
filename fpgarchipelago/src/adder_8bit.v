@@ -17,6 +17,7 @@ wire c5;
 wire c6;
 wire c7;
 
+// its just 8 1-bit adders strung together
 full_adder fa1(.a(a[0]), .b(b[0]), .cin(cin), .cout(c1), .sum(sum[0]));
 full_adder fa2(.a(a[1]), .b(b[1]), .cin(c1), .cout(c2), .sum(sum[1]));
 full_adder fa3(.a(a[2]), .b(b[2]), .cin(c2), .cout(c3), .sum(sum[2]));
