@@ -14,7 +14,7 @@ module mux8to1(
   input [7:0] g,
   input [7:0] h,
   input [2:0] sel,
-  output y
+  output [7:0] y
 );
 
 wire [7:0] t1; 
@@ -24,13 +24,13 @@ wire [7:0] t4;
 wire [7:0] t5;
 wire [7:0] t6;
 
-mux m1(.sel(sel[0]), .a(a), .b(b), .y(t1));
-mux m2(.sel(sel[0]), .a(c), .b(d), .y(t2));
-mux m3(.sel(sel[0]), .a(e), .b(g), .y(t3));
-mux m4(.sel(sel[0]), .a(g), .b(h), .y(t4));
-mux m5(.sel(sel[1]), .a(t1), .b(t2), .y(t5));
-mux m6(.sel(sel[1]), .a(t3), .b(t4), .y(t6));
-mux m7(.sel(sel[2]), .a(t5), .b(t6), .y(y));
+mux8bit m1(.sel(sel[0]), .a(a), .b(b), .y(t1));
+mux8bit m2(.sel(sel[0]), .a(c), .b(d), .y(t2));
+mux8bit m3(.sel(sel[0]), .a(e), .b(f), .y(t3));
+mux8bit m4(.sel(sel[0]), .a(g), .b(h), .y(t4));
+mux8bit m5(.sel(sel[1]), .a(t1), .b(t2), .y(t5));
+mux8bit m6(.sel(sel[1]), .a(t3), .b(t4), .y(t6));
+mux8bit m7(.sel(sel[2]), .a(t5), .b(t6), .y(y));
 
 
 endmodule

@@ -34,17 +34,17 @@ module multiplier (
   assign p[0] = t1;
 
   adder_4bit fa1(
-    .a({t9, t7, t6, t5}), 
-    .b(1'b0, t4, t3, t2}), 
+    .a({t8, t7, t6, t5}), 
+    .b({1'b0, t4, t3, t2}), 
     .cout(y4), 
     .sum({y3, y2, y1, p[1]})
   );
 
   adder_4bit fa2(
     .a({x4, x3, x2, x1}), 
-    .b(y4, y3, y2, y1}), 
+    .b({y4, y3, y2, y1}), 
     .cout(y8),
-    .sum({y7, y6, y5, p[2]
+    .sum({y7, y6, y5, p[2]})
   );
 
   adder_4bit fa3(

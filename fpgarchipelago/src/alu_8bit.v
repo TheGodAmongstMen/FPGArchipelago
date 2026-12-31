@@ -1,6 +1,6 @@
 // this is the 8bit alu for the GBZ80
 // the original Z80 silicon actually has a four bit ALU
-// and only operates on 4-bits at a time 
+// and only operates on 4-bits at a time
 // i wanted to simplify it
 // i'm not sure if the Sharp SM83 also only has a 4-bit ALU
 // huge thanks to gekkio (Joonas Javanainen) for his breakdown
